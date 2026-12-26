@@ -5,7 +5,7 @@ hey there , im skilod form morocco im intrested in quant finance<br>coding ,curr
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/skilod_hu) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/md_houssaini1) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@skilod_) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/skilod_w) 
 # 💻 Tech Stack:
-[![42 badge](https://flexinette.com/b/9iUtpijsZ7ROQP)](https://flexinette.com)![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+[![42 badge](https://flexinette.com/b/9iUtpijsZ7ROQP)](https://flexinette.com)
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=skilod-mh&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=skilod-mh&theme=dark&hide_border=false)<br/>
